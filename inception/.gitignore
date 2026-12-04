@@ -1,0 +1,13 @@
+# Secrets and credentials
+secrets/
+srcs/.env
+
+# Local data
+data/
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.idea/
